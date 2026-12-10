@@ -1,0 +1,39 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'io.github.nagramcheckin'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'io.github.nagramcheckin'
+        minSdk 37
+        targetSdk 37
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}
+
+dependencies {
+    // libxposed API 102：只在编译期可见，不打进 APK（由框架提供实现）
+    compileOnly 'io.github.libxposed:api:102.0.0'
+}

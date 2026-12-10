@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nagram 群签到</string>
+    <string name="module_description">手动添加签到指令，到点自动在 Nagram 群组/频道发送。不含自动学习。</string>
+    <string name="add_target">＋ 添加签到指令</string>
+</resources>

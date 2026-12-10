@@ -1,0 +1,7 @@
+app/src/main/java/io/github/nagramcheckin/Config.java
+app/src/main/java/io/github/nagramcheckin/MainActivity.java
+app/src/main/java/io/github/nagramcheckin/ModuleEntry.java
+app/src/main/java/io/github/nagramcheckin/Scheduler.java
+app/src/main/java/io/github/nagramcheckin/Target.java
+app/src/main/java/io/github/nagramcheckin/TgBridge.java
+build/gen/io/github/nagramcheckin/R.java
